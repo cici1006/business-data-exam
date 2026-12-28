@@ -221,3 +221,44 @@
  .training-current h2{font-size:1.38rem}
  .training-current p{font-size:.92rem}
 }
+
+/* Explain the purpose of each topic, and sharply separate mistakes from correct answers. */
+.priority-badge{display:inline-flex;align-items:center;max-width:100%;line-height:1.35;padding:5px 10px;border-radius:7px;font-size:.95rem;font-weight:850;white-space:nowrap;letter-spacing:.015em}
+.priority-badge.high{color:#a03420;background:#fff0e2;border:1px solid #f0bf9a}
+.priority-badge.medium{color:#174f9c;background:#eaf2ff;border:1px solid #c9dcfa}
+.priority-badge.extra{color:#456276;background:#edf2f6;border:1px solid #d6e1e9}
+.priority-legend{display:flex;flex-wrap:wrap;gap:7px 10px;align-items:center;padding:11px 0 14px}
+.priority-legend p{width:100%;color:#526782;font-size:.87rem;line-height:1.6}
+.exam-kind{background:#edf4ff;color:#225db3;border:1px solid #ccdef5;font-size:.87rem;font-weight:750}
+.learning-goal{font-size:1.06rem;line-height:1.8;color:#496480;margin:7px 0 4px;font-weight:500;overflow-wrap:anywhere}
+.note-summary h3{line-height:1.5}
+.note-summary .chips{gap:6px}
+.quiz-knowledge-level{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:10px}
+.quiz-knowledge .learning-goal{margin:0 0 14px}
+.pitfall-block.learn-block{background:#f7f9fc;border-left:3px solid #b9c9db;padding:16px 18px}
+.pitfall-block.learn-block>h4{color:#183b73;font-size:1.2rem;margin:0 0 12px}
+.pitfall-list{display:grid;gap:14px}
+.pitfall-item{border:1px solid #dce5f1;background:white;border-radius:11px;overflow:hidden}
+.pitfall-row{padding:15px 17px;white-space:normal}
+.pitfall-row+.pitfall-row{border-top:1px solid #dce5f1}
+.pitfall-row h5{font-size:1.06rem;font-weight:850;line-height:1.5;margin:0 0 9px}
+.pitfall-row h5 span{margin-right:3px}
+.pitfall-row p,.pitfall-row .detail-points{font-size:1.06rem;line-height:1.85;color:#192d42;overflow-wrap:anywhere}
+.pitfall-row.mistake{background:#fff4f1}
+.pitfall-row.mistake h5{color:#aa372a}
+.pitfall-row.correction{background:#edf9f1}
+.pitfall-row.correction h5{color:#16734b}
+.pitfall-row.reasoning{background:#fff}
+.pitfall-row.reasoning h5{color:#205aa2}
+.pitfall-row.mistake .detail-points li::marker{color:#b65a48}
+.pitfall-row.correction .detail-points li::marker{color:#24875d}
+@media(max-width:720px){
+ .priority-badge{font-size:.86rem;padding:5px 8px}
+ .priority-legend{gap:6px;padding:8px 0 12px}
+ .priority-legend p{font-size:.83rem}
+ .learning-goal{font-size:1rem;line-height:1.75}
+ .pitfall-block.learn-block{padding:12px}
+ .pitfall-row{padding:12px 12px}
+ .pitfall-row h5{font-size:1.02rem}
+ .pitfall-row p,.pitfall-row .detail-points{font-size:1.02rem;line-height:1.85}
+}
