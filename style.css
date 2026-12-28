@@ -115,3 +115,72 @@
  .sp-toolbar button{padding:8px 11px;font-size:.9rem}
  #mobile-nav button{padding:4px 5px}
 }
+
+/* Readable study hierarchy and immediate answer feedback. */
+.module-nav{font-size:1rem;font-weight:750;line-height:1.5;gap:8px}
+.module-nav .n{font-size:.75rem;font-weight:500;white-space:nowrap}
+.module-top small{font-size:1.15rem;font-weight:800;color:#225db3;line-height:1.4;margin-bottom:4px}
+.module-top h3{font-size:1.38rem;line-height:1.45;color:#183b73}
+.module-kicker{font-size:1.45rem;font-weight:850;color:#2465c7;margin-bottom:8px;line-height:1.35}
+.module-page-title{font-size:clamp(1.95rem,3.3vw,2.5rem);line-height:1.35;letter-spacing:0}
+.module-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 18px}
+.module-tabs button{font-size:1.15rem;line-height:1.4;color:#355b90;border:1px solid #c6d8f0;padding:12px 8px;background:#fff;font-weight:800}
+.module-tabs button.active{background:#2465c7;color:white;border-color:#2465c7}
+.module-chip{font-size:1rem;font-weight:800}
+.note-list{gap:19px}
+.note-summary h3{font-size:1.48rem;line-height:1.45;font-weight:850;color:#163d80}
+.exam-large h4{font-size:1.3rem;line-height:1.5;margin-bottom:16px}
+.answer-structure>.answer-points+.answer-group,.answer-structure>.answer-group+.answer-points{margin-top:20px}
+.answer-group{padding:15px 0;border-top:1px solid #cfdef3}
+.answer-group:first-child{padding-top:0;border-top:0}
+.answer-group:last-child{padding-bottom:0}
+.answer-group h5{margin:0 0 12px;font-size:1.22rem;color:#174f9c;font-weight:800;line-height:1.5}
+.answer-group .answer-points{margin-left:4px}
+.answer-points li{margin-bottom:.85em}
+.note-body .learn-block h4{font-size:1.18rem;line-height:1.45;margin-bottom:12px}
+.detail-points{padding:0 0 0 1.16em;margin:0;font-size:1.06rem;line-height:1.85;overflow-wrap:anywhere}
+.detail-points li{padding-left:.15em;margin-bottom:.72em}
+.detail-points li:last-child{margin-bottom:0}
+.detail-points li::marker{color:#4d83bc}
+.quiz-hint{font-size:.94rem;color:#536d91;margin:5px 0 12px}
+.quiz-feedback.answer{padding:18px;background:#fff;white-space:normal;border-color:#c8d8ea}
+.feedback-status{font-size:1.26rem;padding:10px 13px;background:#eef4ff;border-radius:8px;color:#174f9c}
+.feedback-status.ok{background:#e8f7ee;color:#125b41}
+.feedback-status.wrong{background:#fff1ed;color:#9c3232}
+.quiz-reference{font-size:1.13rem;line-height:1.7;font-weight:700}
+.quiz-explanation{margin:16px 0;padding:16px 18px;background:#f1f6fd;border:1px solid #d8e5f5;border-radius:10px}
+.quiz-explanation h4,.quiz-knowledge>h4{font-size:1.23rem;margin-bottom:10px;color:#174f9c}
+.quiz-explanation p{font-size:1.08rem;line-height:1.85}
+.quiz-knowledge{border:1px solid #d3e2f6;border-left:4px solid #3075d2;border-radius:11px;background:#edf4ff;padding:18px;margin-top:15px}
+.quiz-knowledge>h5{font-size:1.25rem;color:#183b73;margin:0 0 15px;line-height:1.5}
+.quiz-knowledge .answer-points{font-size:1.12rem;line-height:1.85}
+.quiz-more{border-top:1px solid #d0def0;margin-top:16px;padding-top:12px}
+.quiz-more summary{font-size:1rem;font-weight:700;color:#225db3;cursor:pointer;margin-bottom:12px;line-height:1.6}
+.quiz-more .learn-block{padding:12px 14px}
+.quiz-knowledge>button{margin-top:9px;color:#19529e;font-weight:700}
+@media(max-width:720px){
+ .module-nav{font-size:1rem;gap:8px}
+ .module-top small{font-size:1.1rem}
+ .module-top h3{font-size:1.25rem}
+ .module-kicker{font-size:1.35rem}
+ .module-page-title{font-size:1.8rem}
+ .module-tabs{gap:6px;margin-bottom:14px}
+ .module-tabs button{font-size:1.05rem;padding:10px 4px}
+ .note-list{gap:16px}
+ .note-summary h3{font-size:1.36rem;line-height:1.45}
+ .exam-large h4{font-size:1.18rem}
+ .answer-group h5{font-size:1.16rem;margin-bottom:10px}
+ .answer-group{padding:12px 0}
+ .note-body .learn-block h4{font-size:1.13rem}
+ .detail-points{font-size:1.04rem}
+ .quiz-feedback.answer{padding:12px}
+ .quiz-explanation,.quiz-knowledge{padding:13px}
+ .quiz-knowledge>h5{font-size:1.15rem}
+ .quiz-explanation h4,.quiz-knowledge>h4{font-size:1.17rem}
+ .quiz-knowledge .answer-points{font-size:1.08rem}
+}
+.module-nav-text{display:flex;flex-direction:column;gap:2px;line-height:1.35;min-width:0}
+.module-nav-text strong{font-size:1.05rem;color:#183b73;font-weight:850}
+.module-nav-text small{font-size:.84rem;color:#597191;font-weight:600;white-space:nowrap}
+.module-nav.active .module-nav-text strong{color:#1b54ad}
+#sidebar{overflow-y:auto}
